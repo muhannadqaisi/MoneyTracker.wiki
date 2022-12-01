@@ -9,6 +9,6 @@ Welcome to the MoneyTracker wiki!
 - Created by Muhannad Qaisi 
 
 
-![IMG_1995](https://user-images.githubusercontent.com/43585553/204991667-034e2f6b-3359-4f44-9626-4c40e60a5e59.PNG)
-![IMG_1996](https://user-images.githubusercontent.com/43585553/204991694-c3e2eff0-5691-4e9a-a8ed-fec4662da17f.PNG)
-![IMG_1997](https://user-images.githubusercontent.com/43585553/204991843-26ec811a-8ac3-4353-ac8c-b33026ea9a1b.PNG)
+![IMG_1998](https://user-images.githubusercontent.com/43585553/204992690-bc2f7f2f-0e8e-4b1f-b9c3-ec20e40e421d.PNG)
+![IMG_1999](https://user-images.githubusercontent.com/43585553/204992727-2f76d839-cfab-4f5a-aae2-f09869ea3d68.PNG)
+![IMG_2001](https://user-images.githubusercontent.com/43585553/204992732-ce1567e2-463a-4115-b445-1ac8719b221d.PNG)
